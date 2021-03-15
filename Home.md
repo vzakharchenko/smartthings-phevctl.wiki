@@ -1,1 +1,3 @@
-Welcome to the smartthings-phevctl wiki!
+ - [SMS service without Mikrotik](./SMSServiceWithoutSmartthings.md)
+ - [SMS Commands](./supportedSMSCommands.md)
+ - [SMS Error Codes](./supportedSMSErrorCodes.md)
