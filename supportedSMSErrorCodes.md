@@ -16,3 +16,15 @@ The vehicle can\'t run due to a low drive battery temperature. Heating the drive
 Please insert the charge cable to prevent low drive battery temp. Warm-up will start upon insertion.',
 ## errACinfo
 Pre A/C has stopped. Possible causes of this are as follows: Door is Open. Main battery level is Low. Drive Battery temperature is Low.
+
+# Theft Alarm Codes
+## err1intrusion
+Theft Alarm Notification. Unauthorized Intrusion Occurred
+## err1movement
+Theft Alarm Notification. Illegal Vehicle Movement Occurred.
+## err1perimeter
+Theft Alarm Notification. Illegal Vehicle Movement Occurred.
+## err1silent
+Theft Alarm Notification. Unauthorized Vibration Occurred.
+## err1other
+Illegal Access Occurred.
