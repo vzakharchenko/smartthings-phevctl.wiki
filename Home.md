@@ -1,3 +1,3 @@
- - [SMS service without Mikrotik](https://github.com/vzakharchenko/smartthings-phevctl/wiki/SMSServiceWithoutSmartthings)
+ - [SMS service without Smartthings](https://github.com/vzakharchenko/smartthings-phevctl/wiki/SMSServiceWithoutSmartthings)
  - [SMS Commands](https://github.com/vzakharchenko/smartthings-phevctl/wiki/supportedSMSCommands)
  - [SMS Error Codes](https://github.com/vzakharchenko/smartthings-phevctl/wiki/supportedSMSErrorCodes)
